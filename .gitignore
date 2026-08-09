@@ -1,0 +1,28 @@
+### react ###
+.DS_*
+**/*.backup.*
+**/*.back.*
+
+node_modules
+
+*.sublime*
+
+psd
+thumb
+sketch
+node_modules
+.node_modules
+.history
+.docx
+.doc
+
+# Secrets / env
+.env
+.env.*
+!.env.example
+
+# Local uploads (user-generated files, not source)
+uploads/**
+!uploads/.gitkeep
+
+*.log
